@@ -57,6 +57,6 @@ This will unlock that port for Everyone.
 
 This error means that something is already listening on the port/URI that CR\_Documentor wants to listen to. Since two things can't listen to the same thing at the same time, the server can't start.
 
-If you see this when you have two or more Visual Studio instances open, you are probably using an old version of the plugin. This issue was resolved ([Issue #11](https://code.google.com/p/cr-documentor/issues/detail?id=#11)) as of version 2.2.1.0.
+If you see this when you have two or more Visual Studio instances open, you are probably using an old version of the plugin. This issue was resolved ([Issue #11](https://github.com/tillig/CR_Documentor/issues/11)) as of version 2.2.1.0.
 
 If you see it with just one Visual Studio window open, it means you already have something listening on the CR\_Documentor default port of port 11235. You can change the port that CR\_Documentor uses for its internal web server in the ConfigurationOptions dialog.
