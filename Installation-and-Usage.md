@@ -19,6 +19,8 @@ or
 
 The [[Configuration Options]] page explains the various ways you can configure behavior.
 
+**You may need to clear your CodeRush cache.** As of VS 2015 RC, you may notice that after installing the add-in, the _only add-in that shows up for CodeRush is CR_Doocumentor_. I'm not sure why this is, but it seems to be fixed by clearing out the files in your loader cache at `%appdata%\CodeRush for VS .NET\1.1\Settings.xml\Loader` and `%appdata%\CodeRush for VS .NET\1.1\Settings.xml\_Scheme_FrictionFree\Loader`. **It is safe to delete these files because they will be re-created on the next restart of VS.** This will get all the CodeRush features to show up again.
+
 # Usage #
 
   * Open an instance of Visual Studio.
