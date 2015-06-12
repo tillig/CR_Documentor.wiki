@@ -1,7 +1,7 @@
 # Prerequisites #
 To use the latest CR\_Documentor, you must have...
   * Visual Studio 2010.
-  * CodeRush 11.2.8 (2011.2) or higher.
+  * CodeRush 14.2 (2014.2.1) or higher.
 
 CodeRush is a product from DevExpress that enhances Visual Studio and adds a nice plugin framework. While I recommend [getting the full version](https://www.devexpress.com/Products/CodeRush/), there is a free version called [CodeRush Xpress](http://www.devexpress.com/Products/Visual_Studio_Add-in/CodeRushX/).
 
