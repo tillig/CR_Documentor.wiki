@@ -1,5 +1,10 @@
 There are a few known issues with CR\_Documentor. Many have workarounds, but some are with external systems CR\_Documentor can't control. Those items that are planned to be fixed should be filed [as issues](https://github.com/tillig/CR_Documentor/issues). Also check the [[Frequently Asked Questions|FAQ]] page if you find you're having trouble.
 
+# The CR\_Documentor link is the only tool window that shows up.#
+As of VS 2015 RC, you may notice that after installing the add-in, the _only add-in that shows up for CodeRush is CR_Doocumentor_. I'm not sure why this is, but it seems to be fixed by clearing out the files in your loader cache at `%appdata%\CodeRush for VS .NET\1.1\Settings.xml\Loader` and `%appdata%\CodeRush for VS .NET\1.1\Settings.xml\_Scheme_FrictionFree\Loader`. **It is safe to delete these files because they will be re-created on the next restart of VS.** This will get all the CodeRush features to show up again.
+
+[I filed an issue with DevExpress about this. If you are having this problem, please add a comment to that issue so they know it's not just me.](https://www.devexpress.com/support/center/Question/Details/T254485)
+
 # The CR\_Documentor link isn't in the list of tool windows. #
 This generally indicates that CodeRush failed to load the plugin. The most common reason for this is a security restriction in Windows 7/Windows Server 2008 and later if you downloaded the plugin manually. Windows knows the plugin was downloaded from the internet and blocks some of the functionality. (You won't see this if you install from the Visual Studio Gallery.)
 
